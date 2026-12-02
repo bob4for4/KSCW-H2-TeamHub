@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T07:46:37+00:00",
+ "updated": "2026-12-02T13:52:27+00:00",
  "seasons": [
   {
    "ranking": [
@@ -21,7 +21,7 @@
     },
     {
      "rank": 3,
-     "team": "Opfikon Basket Wolves H2",
+     "team": "BBC Schaan H2",
      "gp": 3,
      "w": 3,
      "l": 0,
@@ -29,19 +29,19 @@
     },
     {
      "rank": 4,
+     "team": "Opfikon Basket Wolves H2",
+     "gp": 3,
+     "w": 3,
+     "l": 0,
+     "pts": 6
+    },
+    {
+     "rank": 5,
      "team": "GRBB Chur Herren 1 H2",
      "gp": 4,
      "w": 3,
      "l": 1,
      "pts": 6
-    },
-    {
-     "rank": 5,
-     "team": "BBC Schaan H2",
-     "gp": 2,
-     "w": 2,
-     "l": 0,
-     "pts": 4
     },
     {
      "rank": 6,
@@ -53,15 +53,15 @@
     },
     {
      "rank": 7,
-     "team": "KSC Wiedikon Herren 2 H2",
-     "gp": 5,
+     "team": "Zug Basket H2",
+     "gp": 6,
      "w": 2,
-     "l": 3,
+     "l": 4,
      "pts": 4
     },
     {
      "rank": 8,
-     "team": "Zug Basket H2",
+     "team": "KSC Wiedikon Herren 2 H2",
      "gp": 6,
      "w": 2,
      "l": 4,
@@ -1248,10 +1248,10 @@
      "away": "Frauenfeld Herren 1 H2",
      "homeClub": "Unicorn 02 Basket",
      "awayClub": "CVJM Frauenfeld",
-     "final": false,
+     "final": true,
      "withdrawn": false,
      "counts": true,
-     "state": "gespielt",
+     "state": "homologiert",
      "venue": {
       "name": "Sporthalle Seefeld",
       "address": "Schmittegass 100",
@@ -1285,7 +1285,7 @@
      "final": false,
      "withdrawn": false,
      "counts": true,
-     "state": "noch nicht gespielt",
+     "state": "gespielt",
      "venue": {
       "name": "Weiterführende Schulen (WSV)",
       "address": "Marianumstrasse 43",
@@ -1295,6 +1295,32 @@
      "referees": [
       "Luma Ersun",
       "Louis-Marie Eric Alexandre"
+     ],
+     "score": [
+      75,
+      67
+     ],
+     "quarters": [
+      [
+       17,
+       22
+      ],
+      [
+       14,
+       27
+      ],
+      [
+       24,
+       12
+      ],
+      [
+       20,
+       6
+      ]
+     ],
+     "points": [
+      2,
+      0
      ]
     },
     {
