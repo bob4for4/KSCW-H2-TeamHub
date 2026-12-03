@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T13:52:27+00:00",
+ "updated": "2026-12-03T16:33:36+00:00",
  "seasons": [
   {
    "ranking": [
@@ -45,6 +45,14 @@
     },
     {
      "rank": 6,
+     "team": "Unicorn 02 Basket H2",
+     "gp": 8,
+     "w": 3,
+     "l": 5,
+     "pts": 6
+    },
+    {
+     "rank": 7,
      "team": "Wohlen Basket H2",
      "gp": 4,
      "w": 2,
@@ -52,7 +60,7 @@
      "pts": 4
     },
     {
-     "rank": 7,
+     "rank": 8,
      "team": "Zug Basket H2",
      "gp": 6,
      "w": 2,
@@ -60,7 +68,7 @@
      "pts": 4
     },
     {
-     "rank": 8,
+     "rank": 9,
      "team": "KSC Wiedikon Herren 2 H2",
      "gp": 6,
      "w": 2,
@@ -68,19 +76,11 @@
      "pts": 4
     },
     {
-     "rank": 9,
-     "team": "Unicorn 02 Basket H2",
-     "gp": 7,
-     "w": 2,
-     "l": 5,
-     "pts": 4
-    },
-    {
      "rank": 10,
      "team": "Opfikon Basket Rams H2",
-     "gp": 5,
+     "gp": 6,
      "w": 0,
-     "l": 5,
+     "l": 6,
      "pts": 0
     }
    ],
@@ -1282,10 +1282,10 @@
      "away": "KSC Wiedikon Herren 2 H2",
      "homeClub": "BBC Schaan",
      "awayClub": "KSC Wiedikon",
-     "final": false,
+     "final": true,
      "withdrawn": false,
      "counts": true,
-     "state": "gespielt",
+     "state": "homologiert",
      "venue": {
       "name": "Weiterführende Schulen (WSV)",
       "address": "Marianumstrasse 43",
@@ -1336,7 +1336,7 @@
      "final": false,
      "withdrawn": false,
      "counts": true,
-     "state": "noch nicht gespielt",
+     "state": "gespielt",
      "venue": {
       "name": "Sporthalle Seefeld",
       "address": "Schmittegass 100",
@@ -1346,6 +1346,15 @@
      "referees": [
       "Ljubanic Jovan",
       "Brombacher Linus Jonathan"
+     ],
+     "score": [
+      83,
+      48
+     ],
+     "quarters": [],
+     "points": [
+      2,
+      0
      ]
     },
     {
@@ -1419,8 +1428,8 @@
       "city": "Vaduz"
      },
      "referees": [
-      "Manojlovic Petar",
-      "Luma Ersun"
+      "Frischknecht Thomas",
+      "Manojlovic Petar"
      ]
     },
     {
