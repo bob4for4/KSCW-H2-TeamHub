@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:33:36+00:00",
+ "updated": "2026-12-04T19:03:07+00:00",
  "seasons": [
   {
    "ranking": [
@@ -45,6 +45,14 @@
     },
     {
      "rank": 6,
+     "team": "KSC Wiedikon Herren 2 H2",
+     "gp": 7,
+     "w": 3,
+     "l": 4,
+     "pts": 6
+    },
+    {
+     "rank": 7,
      "team": "Unicorn 02 Basket H2",
      "gp": 8,
      "w": 3,
@@ -52,7 +60,7 @@
      "pts": 6
     },
     {
-     "rank": 7,
+     "rank": 8,
      "team": "Wohlen Basket H2",
      "gp": 4,
      "w": 2,
@@ -60,19 +68,11 @@
      "pts": 4
     },
     {
-     "rank": 8,
-     "team": "Zug Basket H2",
-     "gp": 6,
-     "w": 2,
-     "l": 4,
-     "pts": 4
-    },
-    {
      "rank": 9,
-     "team": "KSC Wiedikon Herren 2 H2",
-     "gp": 6,
+     "team": "Zug Basket H2",
+     "gp": 7,
      "w": 2,
-     "l": 4,
+     "l": 5,
      "pts": 4
     },
     {
@@ -1333,10 +1333,10 @@
      "away": "Opfikon Basket Rams H2",
      "homeClub": "Unicorn 02 Basket",
      "awayClub": "Opfikon Basket",
-     "final": false,
+     "final": true,
      "withdrawn": false,
      "counts": true,
-     "state": "gespielt",
+     "state": "homologiert",
      "venue": {
       "name": "Sporthalle Seefeld",
       "address": "Schmittegass 100",
@@ -1367,10 +1367,10 @@
      "away": "KSC Wiedikon Herren 2 H2",
      "homeClub": "Zug Basket",
      "awayClub": "KSC Wiedikon",
-     "final": false,
+     "final": true,
      "withdrawn": false,
      "counts": true,
-     "state": "noch nicht gespielt",
+     "state": "homologiert",
      "venue": {
       "name": "Kantonsschule Zug",
       "address": "Lüssiweg 24",
@@ -1380,6 +1380,32 @@
      "referees": [
       "Vincent Sinthuyan",
       "Stojic Nikola"
+     ],
+     "score": [
+      75,
+      89
+     ],
+     "quarters": [
+      [
+       20,
+       16
+      ],
+      [
+       26,
+       21
+      ],
+      [
+       15,
+       25
+      ],
+      [
+       14,
+       27
+      ]
+     ],
+     "points": [
+      0,
+      2
      ]
     },
     {
