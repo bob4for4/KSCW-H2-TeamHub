@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-04T19:03:07+00:00",
+ "updated": "2026-12-05T13:19:09+00:00",
  "seasons": [
   {
    "ranking": [
     {
      "rank": 1,
      "team": "BZO Highlanders H2",
-     "gp": 7,
-     "w": 5,
+     "gp": 8,
+     "w": 6,
      "l": 2,
-     "pts": 10
+     "pts": 12
     },
     {
      "rank": 2,
@@ -62,9 +62,9 @@
     {
      "rank": 8,
      "team": "Wohlen Basket H2",
-     "gp": 4,
+     "gp": 5,
      "w": 2,
-     "l": 2,
+     "l": 3,
      "pts": 4
     },
     {
@@ -1418,10 +1418,10 @@
      "away": "BZO Highlanders H2",
      "homeClub": "Wohlen Basket",
      "awayClub": "BZO",
-     "final": false,
+     "final": true,
      "withdrawn": false,
      "counts": true,
-     "state": "noch nicht gespielt",
+     "state": "homologiert",
      "venue": {
       "name": "Kantonsschule Wohlen T3",
       "address": "Allmendstrasse 26",
@@ -1431,6 +1431,32 @@
      "referees": [
       "Lemonnier Alexandre",
       "Cacioppo Samuel"
+     ],
+     "score": [
+      58,
+      69
+     ],
+     "quarters": [
+      [
+       17,
+       24
+      ],
+      [
+       19,
+       10
+      ],
+      [
+       12,
+       13
+      ],
+      [
+       10,
+       22
+      ]
+     ],
+     "points": [
+      0,
+      2
      ]
     },
     {
