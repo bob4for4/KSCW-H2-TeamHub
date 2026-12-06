@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T13:19:09+00:00",
+ "updated": "2026-12-06T21:52:43+00:00",
  "seasons": [
   {
    "ranking": [
@@ -13,6 +13,22 @@
     },
     {
      "rank": 2,
+     "team": "BBC Schaan H2",
+     "gp": 4,
+     "w": 4,
+     "l": 0,
+     "pts": 8
+    },
+    {
+     "rank": 3,
+     "team": "Opfikon Basket Wolves H2",
+     "gp": 4,
+     "w": 4,
+     "l": 0,
+     "pts": 8
+    },
+    {
+     "rank": 4,
      "team": "Frauenfeld Herren 1 H2",
      "gp": 7,
      "w": 4,
@@ -20,27 +36,11 @@
      "pts": 8
     },
     {
-     "rank": 3,
-     "team": "BBC Schaan H2",
-     "gp": 3,
-     "w": 3,
-     "l": 0,
-     "pts": 6
-    },
-    {
-     "rank": 4,
-     "team": "Opfikon Basket Wolves H2",
-     "gp": 3,
-     "w": 3,
-     "l": 0,
-     "pts": 6
-    },
-    {
      "rank": 5,
      "team": "GRBB Chur Herren 1 H2",
-     "gp": 4,
+     "gp": 5,
      "w": 3,
-     "l": 1,
+     "l": 2,
      "pts": 6
     },
     {
@@ -70,9 +70,9 @@
     {
      "rank": 9,
      "team": "Zug Basket H2",
-     "gp": 7,
+     "gp": 8,
      "w": 2,
-     "l": 5,
+     "l": 6,
      "pts": 4
     },
     {
@@ -1472,7 +1472,7 @@
      "final": false,
      "withdrawn": false,
      "counts": true,
-     "state": "noch nicht gespielt",
+     "state": "gespielt",
      "venue": {
       "name": "Weiterführende Schulen (WSV)",
       "address": "Marianumstrasse 43",
@@ -1482,6 +1482,32 @@
      "referees": [
       "Frischknecht Thomas",
       "Manojlovic Petar"
+     ],
+     "score": [
+      85,
+      69
+     ],
+     "quarters": [
+      [
+       15,
+       20
+      ],
+      [
+       30,
+       9
+      ],
+      [
+       27,
+       16
+      ],
+      [
+       13,
+       24
+      ]
+     ],
+     "points": [
+      2,
+      0
      ]
     },
     {
@@ -1497,7 +1523,7 @@
      "final": false,
      "withdrawn": false,
      "counts": true,
-     "state": "noch nicht gespielt",
+     "state": "gespielt",
      "venue": {
       "name": "Gewerbliche Berufsschule Chur 3fach",
       "address": "Sennensteinstrasse 20",
@@ -1507,6 +1533,32 @@
      "referees": [
       "Rakic Bratislav",
       "Louis-Marie Eric Alexandre"
+     ],
+     "score": [
+      65,
+      77
+     ],
+     "quarters": [
+      [
+       12,
+       21
+      ],
+      [
+       22,
+       18
+      ],
+      [
+       19,
+       20
+      ],
+      [
+       12,
+       18
+      ]
+     ],
+     "points": [
+      0,
+      2
      ]
     },
     {
