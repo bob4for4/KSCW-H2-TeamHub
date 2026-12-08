@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:52:43+00:00",
+ "updated": "2026-12-08T05:00:20+00:00",
  "seasons": [
   {
    "ranking": [
@@ -1469,10 +1469,10 @@
      "away": "Zug Basket H2",
      "homeClub": "BBC Schaan",
      "awayClub": "Zug Basket",
-     "final": false,
+     "final": true,
      "withdrawn": false,
      "counts": true,
-     "state": "gespielt",
+     "state": "homologiert",
      "venue": {
       "name": "Weiterführende Schulen (WSV)",
       "address": "Marianumstrasse 43",
@@ -1520,10 +1520,10 @@
      "away": "Opfikon Basket Wolves H2",
      "homeClub": "GRBB",
      "awayClub": "Opfikon Basket",
-     "final": false,
+     "final": true,
      "withdrawn": false,
      "counts": true,
-     "state": "gespielt",
+     "state": "homologiert",
      "venue": {
       "name": "Gewerbliche Berufsschule Chur 3fach",
       "address": "Sennensteinstrasse 20",
