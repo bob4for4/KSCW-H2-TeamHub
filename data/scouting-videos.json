@@ -1,0 +1,96 @@
+{
+ "season": "2026/27",
+ "videos": [
+  {
+   "id": "81Xf883DHnc",
+   "date": "2026-12-02",
+   "home": "Unicorn 02 Basket H2",
+   "away": "Opfikon Basket Rams H2",
+   "number": "26-04596",
+   "channel": "Unicorn 02 Spreitenbach",
+   "title": "ProBasket 2. Liga - Full Game - Unicorn 02 Spreitenbach vs. Opfikon Basket Rams"
+  },
+  {
+   "id": "x1IzTOuGpjM",
+   "date": "2026-11-27",
+   "home": "Unicorn 02 Basket H2",
+   "away": "Frauenfeld Herren 1 H2",
+   "number": "26-04572",
+   "channel": "Unicorn 02 Spreitenbach",
+   "title": "ProBasket 2. Liga - Full Game - Unicorn 02 Spreitenbach vs. Frauenfeld"
+  },
+  {
+   "id": "3qdbDwf-JGM",
+   "date": "2026-11-24",
+   "home": "Opfikon Basket Wolves H2",
+   "away": "Unicorn 02 Basket H2",
+   "number": "26-04542",
+   "channel": "Opfikon Basket Wolves",
+   "title": "Opfikon Basket Wolves vs. Unicorns Spreitenbach | Gamevideo | 24.11.2026"
+  },
+  {
+   "id": "SJTXHdTe0Wg",
+   "date": "2026-11-22",
+   "home": "Unicorn 02 Basket H2",
+   "away": "Wohlen Basket H2",
+   "number": "26-04546",
+   "channel": "Unicorn 02 Spreitenbach",
+   "title": "ProBasket 2. Liga - Full Game - Unicorn 02 Spreitenbach vs. Wohlen Basket"
+  },
+  {
+   "id": "7UgMmSeGsU8",
+   "date": "2026-11-06",
+   "home": "KSC Wiedikon Herren 2 H2",
+   "away": "Unicorn 02 Basket H2",
+   "number": "26-04612",
+   "channel": "Unicorn 02 Spreitenbach",
+   "title": "ProBasket 2. Liga - Full Game - KSC Wiedikon vs. Unicorn 02 Spreitenbach"
+  },
+  {
+   "id": "3ywVgzqSbdg",
+   "date": "2026-10-30",
+   "home": "GRBB Chur Herren 1 H2",
+   "away": "Unicorn 02 Basket H2",
+   "number": "26-04600",
+   "channel": "Unicorn 02 Spreitenbach",
+   "title": "ProBasket 2. Liga - Full Game - GRBB vs. Unicorn 02 Spreitenbach"
+  },
+  {
+   "id": "DbtMraRcZP0",
+   "date": "2026-10-28",
+   "home": "Unicorn 02 Basket H2",
+   "away": "Zug Basket H2",
+   "number": "26-04608",
+   "channel": "Unicorn 02 Spreitenbach",
+   "title": "ProBasket 2. Liga - Full Game - Unicorn 02 Spreitenbach vs. Zug Basket"
+  },
+  {
+   "id": "si36E44k8GE",
+   "date": "2026-10-23",
+   "home": "BZO Highlanders H2",
+   "away": "Unicorn 02 Basket H2",
+   "number": "26-04627",
+   "channel": "Unicorn 02 Spreitenbach",
+   "title": "ProBasket 2. Liga - Full Game - BZO Highlanders vs. Unicorn 02 Spreitenbach"
+  },
+  {
+   "id": "atk__il0MuA",
+   "date": "2026-10-06",
+   "home": "Opfikon Basket Wolves H2",
+   "away": "Opfikon Basket Rams H2",
+   "number": "26-04579",
+   "channel": "Opfikon Basket Wolves",
+   "title": "Opfikon Basket Wolves vs. Rams | Gamevideo | 06.12.2026 Probasket H2LR"
+  },
+  {
+   "id": "7fREQ_KtBM4",
+   "date": "2026-09-29",
+   "home": "Opfikon Basket Rams H2",
+   "away": "Opfikon Basket Wolves H2",
+   "number": "26-04624",
+   "channel": "Opfikon Basket Wolves",
+   "title": "Opfikon Basket Wolves vs. Rams | Game Footage | ProBasket H2LR 29.09.2026"
+  }
+ ],
+ "_note": "Made by scripts/update_scouting.py from the Unicorn 02 and Opfikon Wolves YouTube channels. Full league games only."
+}
