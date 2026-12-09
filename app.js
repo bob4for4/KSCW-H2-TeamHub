@@ -14,6 +14,7 @@
     news: [],
     playbook: [],
     clubs: [],
+    scoutVideos: [], // full games of league opponents (data/scouting-videos.json)
     trainings: [], // rows of the Trainings tab (weekly pattern, cancellations, extras)
     att: { answers: {}, away: [], loaded: false, error: "", queue: [], sending: false }, // attendance, from the Apps Script; queue = taps not saved yet
     season: 0, // index into league.seasons (0 = current)
@@ -535,11 +536,34 @@
       '<div class="stat-tile"><b>' + (pt && pt.gp ? perGame(pt.pa, pt.gp).toFixed(1) : "–") + "</b><span>OPPG</span></div></div></section>";
   }
 
+  const ytId = (url) => { const m = String(url || "").match(/(?:v=|youtu\.be\/)([\w-]{11})/); return m ? m[1] : url; };
+
+  // Full games of our next opponents from data/scouting-videos.json (made by scripts/update_scouting.py
+  // from the Unicorn 02 and Opfikon Wolves channels): their latest 3, shown from 14 days before the game.
+  function autoScouting() {
+    const s = state.league.seasons[0];
+    const vids = state.scoutVideos || [];
+    const name = (t) => (t === s.team ? "us" : short(t).replace(/\s+Herren\s+\d+$/, "").replace(/ Basket\b/, ""));
+    const day = (d, wd) => asDate(d).toLocaleDateString("en-GB", { weekday: wd ? "short" : undefined, day: "numeric", month: "short", timeZone: "UTC" });
+    return teamGames(s).filter((g) => g.date && !hasScore(g)).flatMap((g) => {
+      const v = ourView(g, s);
+      const from = new Date(asDate(g.date).getTime() - 14 * 864e5).toISOString().slice(0, 10);
+      return vids.filter((x) => (x.home === v.opp || x.away === v.opp) && x.date < g.date).slice(0, 3).map((x) => ({
+        date: from, until: g.date, link: "https://www.youtube.com/watch?v=" + x.id,
+        title: "Scouting " + name(v.opp) + ": vs " + name(x.home === v.opp ? x.away : x.home) + " (" + day(x.date) + ")",
+        text: "Full game · we play them " + day(g.date, true) + ", " + (v.home ? "home" : "away"),
+      }));
+    });
+  }
+
   function newsList() {
     // A news row shows from its date on; with an "until" date it is hidden from the day after.
     const today = todayStr();
     const items = state.news.map((n) => ({ date: normDate(pick(n, "date")), until: normDate(pick(n, "until")), title: pick(n, "title", "headline"), text: pick(n, "text", "body"), link: pick(n, "link", "url") }))
-      .filter((n) => n.title && !(n.date && n.date > today) && !(n.until && n.until < today));
+      .concat(autoScouting())
+      .filter((n) => n.title && !(n.date && n.date > today) && !(n.until && n.until < today))
+      // the same video for the same game only once (a sheet row wins over the automatic one)
+      .filter((n, i, all) => all.findIndex((m) => m.until === n.until && ytId(m.link) === ytId(n.link)) === i);
     // Soonest game first (by "until", the game date); rows without one go last.
     const key = (n) => n.until || "9999";
     items.sort((a, b) => key(a).localeCompare(key(b)));
@@ -1325,6 +1349,10 @@
       const res = await fetch("data/teams.json?v=" + Date.now(), { cache: "no-store" });
       state.clubs = (await res.json()).clubs || [];
     } catch (e) { state.clubs = []; }
+    try {
+      const res = await fetch("data/scouting-videos.json?v=" + Date.now(), { cache: "no-store" });
+      state.scoutVideos = (await res.json()).videos || [];
+    } catch (e) { state.scoutVideos = []; }
     const t = CFG.tabs || {};
     // One stats tab per season, e.g. "Stats 2026/27" (local copy: data/Stats-2026-27.csv).
     const statsTab = (s) => (t.stats || "Stats") + " " + s.season;
