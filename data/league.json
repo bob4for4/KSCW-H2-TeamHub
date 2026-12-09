@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-08T05:00:20+00:00",
+ "updated": "2026-12-09T14:09:38+00:00",
  "seasons": [
   {
    "ranking": [
     {
      "rank": 1,
      "team": "BZO Highlanders H2",
-     "gp": 8,
-     "w": 6,
+     "gp": 9,
+     "w": 7,
      "l": 2,
-     "pts": 12
+     "pts": 14
     },
     {
      "rank": 2,
@@ -78,9 +78,9 @@
     {
      "rank": 10,
      "team": "Opfikon Basket Rams H2",
-     "gp": 6,
+     "gp": 7,
      "w": 0,
-     "l": 6,
+     "l": 7,
      "pts": 0
     }
    ],
@@ -1571,10 +1571,10 @@
      "away": "BZO Highlanders H2",
      "homeClub": "Opfikon Basket",
      "awayClub": "BZO",
-     "final": false,
+     "final": true,
      "withdrawn": false,
      "counts": true,
-     "state": "noch nicht gespielt",
+     "state": "homologiert",
      "venue": {
       "name": "Schulhaus Lättenwiesen",
       "address": "Giebeleichstrasse 48",
@@ -1584,6 +1584,32 @@
      "referees": [
       "Schaudt Caspar",
       "Tomus Alexandru"
+     ],
+     "score": [
+      68,
+      80
+     ],
+     "quarters": [
+      [
+       18,
+       18
+      ],
+      [
+       13,
+       29
+      ],
+      [
+       21,
+       15
+      ],
+      [
+       16,
+       18
+      ]
+     ],
+     "points": [
+      0,
+      2
      ]
     },
     {
