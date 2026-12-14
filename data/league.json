@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T06:24:58+00:00",
+ "updated": "2026-12-14T14:01:43+00:00",
  "seasons": [
   {
    "ranking": [
@@ -14,10 +14,10 @@
     {
      "rank": 2,
      "team": "BBC Schaan H2",
-     "gp": 4,
-     "w": 4,
+     "gp": 5,
+     "w": 5,
      "l": 0,
-     "pts": 8
+     "pts": 10
     },
     {
      "rank": 3,
@@ -38,18 +38,18 @@
     {
      "rank": 5,
      "team": "Frauenfeld Herren 1 H2",
-     "gp": 7,
+     "gp": 8,
      "w": 4,
-     "l": 3,
+     "l": 4,
      "pts": 8
     },
     {
      "rank": 6,
      "team": "KSC Wiedikon Herren 2 H2",
-     "gp": 7,
-     "w": 3,
+     "gp": 8,
+     "w": 4,
      "l": 4,
-     "pts": 6
+     "pts": 8
     },
     {
      "rank": 7,
@@ -62,9 +62,9 @@
     {
      "rank": 8,
      "team": "Wohlen Basket H2",
-     "gp": 5,
+     "gp": 6,
      "w": 2,
-     "l": 3,
+     "l": 4,
      "pts": 4
     },
     {
@@ -1622,10 +1622,10 @@
      "away": "GRBB Chur Herren 1 H2",
      "homeClub": "Opfikon Basket",
      "awayClub": "GRBB",
-     "final": false,
+     "final": true,
      "withdrawn": false,
      "counts": true,
-     "state": "gespielt",
+     "state": "homologiert",
      "venue": {
       "name": "Schulhaus Lättenwiesen",
       "address": "Giebeleichstrasse 48",
@@ -1656,10 +1656,10 @@
      "away": "KSC Wiedikon Herren 2 H2",
      "homeClub": "CVJM Frauenfeld",
      "awayClub": "KSC Wiedikon",
-     "final": false,
+     "final": true,
      "withdrawn": false,
      "counts": true,
-     "state": "noch nicht gespielt",
+     "state": "homologiert",
      "venue": {
       "name": "Kantonsschule Frauenfeld 3F",
       "address": "Sternwartestrasse 5",
@@ -1669,6 +1669,32 @@
      "referees": [
       "Russo Alfio",
       "Luma Ersun"
+     ],
+     "score": [
+      65,
+      75
+     ],
+     "quarters": [
+      [
+       14,
+       20
+      ],
+      [
+       12,
+       21
+      ],
+      [
+       20,
+       20
+      ],
+      [
+       19,
+       14
+      ]
+     ],
+     "points": [
+      0,
+      2
      ]
     },
     {
@@ -1681,10 +1707,10 @@
      "away": "BBC Schaan H2",
      "homeClub": "Wohlen Basket",
      "awayClub": "BBC Schaan",
-     "final": false,
+     "final": true,
      "withdrawn": false,
      "counts": true,
-     "state": "noch nicht gespielt",
+     "state": "homologiert",
      "venue": {
       "name": "Kantonsschule Wohlen T3",
       "address": "Allmendstrasse 26",
@@ -1694,6 +1720,32 @@
      "referees": [
       "Enkhtsetseg Temuulen",
       "Luma Ersun"
+     ],
+     "score": [
+      49,
+      70
+     ],
+     "quarters": [
+      [
+       11,
+       17
+      ],
+      [
+       14,
+       22
+      ],
+      [
+       16,
+       12
+      ],
+      [
+       8,
+       19
+      ]
+     ],
+     "points": [
+      0,
+      2
      ]
     },
     {
