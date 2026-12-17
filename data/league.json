@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:03:15+00:00",
+ "updated": "2026-12-17T13:01:12+00:00",
  "seasons": [
   {
    "ranking": [
@@ -1758,10 +1758,10 @@
      "away": "Opfikon Basket Rams H2",
      "homeClub": "Wohlen Basket",
      "awayClub": "Opfikon Basket",
-     "final": false,
+     "final": true,
      "withdrawn": false,
      "counts": true,
-     "state": "gespielt",
+     "state": "homologiert",
      "venue": {
       "name": "Kantonsschule Wohlen T3",
       "address": "Allmendstrasse 26",
