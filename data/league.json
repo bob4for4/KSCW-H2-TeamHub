@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-17T13:01:12+00:00",
+ "updated": "2026-12-17T23:37:40+00:00",
  "seasons": [
   {
    "ranking": [
     {
      "rank": 1,
      "team": "BZO Highlanders H2",
-     "gp": 9,
-     "w": 7,
+     "gp": 10,
+     "w": 8,
      "l": 2,
-     "pts": 14
+     "pts": 16
     },
     {
      "rank": 2,
@@ -22,9 +22,9 @@
     {
      "rank": 3,
      "team": "Opfikon Basket Wolves H2",
-     "gp": 4,
+     "gp": 5,
      "w": 4,
-     "l": 0,
+     "l": 1,
      "pts": 8
     },
     {
@@ -1812,7 +1812,7 @@
      "final": false,
      "withdrawn": false,
      "counts": true,
-     "state": "noch nicht gespielt",
+     "state": "gespielt",
      "venue": {
       "name": "Schulhaus Lättenwiesen",
       "address": "Giebeleichstrasse 48",
@@ -1822,6 +1822,15 @@
      "referees": [
       "Ghiringhelli Sebastian",
       "Braun David"
+     ],
+     "score": [
+      51,
+      67
+     ],
+     "quarters": [],
+     "points": [
+      0,
+      2
      ]
     },
     {
