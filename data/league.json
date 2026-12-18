@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:37:40+00:00",
+ "updated": "2026-12-18T18:53:46+00:00",
  "seasons": [
   {
    "ranking": [
@@ -1809,10 +1809,10 @@
      "away": "BZO Highlanders H2",
      "homeClub": "Opfikon Basket",
      "awayClub": "BZO",
-     "final": false,
+     "final": true,
      "withdrawn": false,
      "counts": true,
-     "state": "gespielt",
+     "state": "homologiert",
      "venue": {
       "name": "Schulhaus Lättenwiesen",
       "address": "Giebeleichstrasse 48",
