@@ -5,10 +5,13 @@ probasket.ch) and write them to data/league.json for the hub.
 Standard library only, so it runs anywhere Python 3.8+ is installed.
 Usage:  python3 scripts/update_league.py
 """
+import http.client
 import json
 import os
 import ssl
 import sys
+import time
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
@@ -17,6 +20,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONFIG = os.path.join(ROOT, "data", "seasons.json")
 OUT = os.path.join(ROOT, "data", "league.json")
 BASE = "https://www.basketplan.ch"
+RETRY_DELAYS = (20, 60, 120)  # seconds; basketplan sometimes answers 503 briefly
 
 
 def ssl_context():
@@ -31,8 +35,16 @@ def ssl_context():
 def fetch(path):
     url = BASE + path + "&xmlView=true&perspective=de_default"
     req = urllib.request.Request(url, headers={"User-Agent": "KSCW-H2-team-hub/1.0"})
-    with urllib.request.urlopen(req, timeout=60, context=ssl_context()) as resp:
-        return resp.read()
+    for delay in RETRY_DELAYS + (None,):
+        try:
+            with urllib.request.urlopen(req, timeout=60, context=ssl_context()) as resp:
+                return resp.read()
+        except (OSError, http.client.HTTPException) as exc:
+            # a 4xx means the request itself is wrong, so waiting won't help
+            if delay is None or (isinstance(exc, urllib.error.HTTPError) and exc.code < 500):
+                raise
+            print("basketplan: %s, retrying in %ss" % (exc, delay), file=sys.stderr)
+            time.sleep(delay)
 
 
 def find_league_holding(federation_id, season_id, league_short):
