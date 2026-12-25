@@ -32,6 +32,13 @@ def ssl_context():
         return ssl.create_default_context()
 
 
+def is_temporary(exc):
+    """True when basketplan is unreachable or busy, as opposed to a wrong request."""
+    if isinstance(exc, urllib.error.HTTPError):
+        return exc.code >= 500
+    return isinstance(exc, (OSError, http.client.HTTPException))
+
+
 def fetch(path):
     url = BASE + path + "&xmlView=true&perspective=de_default"
     req = urllib.request.Request(url, headers={"User-Agent": "KSCW-H2-team-hub/1.0"})
@@ -41,7 +48,7 @@ def fetch(path):
                 return resp.read()
         except (OSError, http.client.HTTPException) as exc:
             # a 4xx means the request itself is wrong, so waiting won't help
-            if delay is None or (isinstance(exc, urllib.error.HTTPError) and exc.code < 500):
+            if delay is None or not is_temporary(exc):
                 raise
             print("basketplan: %s, retrying in %ss" % (exc, delay), file=sys.stderr)
             time.sleep(delay)
@@ -170,6 +177,11 @@ def main():
 if __name__ == "__main__":
     try:
         main()
-    except Exception as exc:  # keep the old data if basketplan is down
+    except Exception as exc:
+        if is_temporary(exc):
+            # keep the old data and let the calendar and video steps still run;
+            # "::warning::" shows as a yellow note on the GitHub run
+            print("::warning::basketplan unreachable, kept the old data: %s" % exc)
+            sys.exit(0)
         print("Update failed:", exc, file=sys.stderr)
         sys.exit(1)
